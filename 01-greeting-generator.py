@@ -1,0 +1,12 @@
+str_name_empfaenger = input("Wer hat Geburtstag? ")
+alter_empfaenger = input("Wie alt wird die Person? ")
+str_name_absender = input("Von wem gehen die Geburtstagsgrüße aus? ")
+int_differenz_100 = 100-int(alter_empfaenger)
+
+print("Hallo " + str_name_empfaenger + "!")
+print("Ich wünsche dir das allerbeste zu deinem " + alter_empfaenger + ". Geburstag!")
+print("Nur noch " + str(int_differenz_100) + " Jahre, dann bist du 100 Jahre alt, toll!")
+print("Ich wünsche dir einen schönen Geburstag und hoffe du lässt dich schön von deinen Liebsten feiern.")
+print("Beste Grüße aus Frankfurt")
+print("")
+print("Dein Freund " + str_name_absender + " <3")
